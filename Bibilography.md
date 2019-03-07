@@ -1,0 +1,1 @@
+Creating foreign key dependencies with Hibernate : https://www.journaldev.com/2916/hibernate-one-to-one-mapping-example-annotation
